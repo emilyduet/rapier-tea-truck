@@ -6,6 +6,8 @@
 
 **直接玩（手機、電腦都可以，不用下載）：https://emilyduet.github.io/rapier-tea-truck/**
 
+影片：https://youtu.be/JZE2aey_zB8
+
 ![飛過跳台，箱子浮起來](media/jump.jpg)
 
 ## 怎麼玩
